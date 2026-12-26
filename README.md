@@ -16,9 +16,9 @@ RbRM reconstructs STEP-compatible B-Rep solids from **pre-segmented engineering 
 
 ## 🎥 Demo
 
-[Download the 36-second workflow video](https://github.com/zhuimeng00/RbRM/releases/download/cloudcompare-v0.4.0/RbRM-workflow.mp4) · [Earlier prototype on Bilibili](https://www.bilibili.com/video/BV1VjY4zAEBw/)
+[Download the full-screen workflow video (2 min, Chinese step captions)](https://github.com/zhuimeng00/RbRM/releases/download/cloudcompare-v0.4.0/RbRM-workflow.mp4) · [Earlier prototype on Bilibili](https://www.bilibili.com/video/BV1VjY4zAEBw/)
 
-The clip shows feature fitting, assembly and deviation analysis for CADParser `00008_index_2`. This recording shows a partial reconstruction in CloudCompare 2.13.1. The downloadable plugin below was tested with 2.13.2.
+The full-screen video shows the complete CloudCompare plugin workflow—importing pre-segmented feature instances, parameter and role setup, HFI/GGO fitting, VEE/SDA assembly, and deviation map inspection—for CADParser `00008_index_2` (recorded in CloudCompare 2.13.1; the downloadable plugin below is built and tested for 2.13.2).
 
 ## ⚡ Quick Start
 
