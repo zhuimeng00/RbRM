@@ -16,11 +16,9 @@ RbRM reconstructs STEP-compatible B-Rep solids from **pre-segmented engineering 
 
 ## 🎥 Demo
 
-Check out our prototype demonstration:
+[Download the 36-second workflow video](https://github.com/zhuimeng00/RbRM/releases/download/cloudcompare-v0.4.0/RbRM-workflow.mp4) · [Earlier prototype on Bilibili](https://www.bilibili.com/video/BV1VjY4zAEBw/)
 
-- [RbRM: CloudCompare Plugin Demo (Bilibili)](https://www.bilibili.com/video/BV1VjY4zAEBw/)
-
-*(Note: This video demonstrates the overall workflow of the prototype. The backend reconstruction components have been further improved in the published paper version.)*
+The clip shows feature fitting, assembly and deviation analysis for CADParser `00008_index_2`. This recording shows a partial reconstruction in CloudCompare 2.13.1. The downloadable plugin below was tested with 2.13.2.
 
 ## ⚡ Quick Start
 
@@ -60,7 +58,18 @@ See the [evaluation guide](deviation_analysis/readme_eval.md) for other datasets
 
 ## 🧩 CloudCompare Plugin
 
-The optional CloudCompare plugin is being tested with the official Windows x64 release of CloudCompare 2.13.2. It uses a separate Python backend with CadQuery. The standalone workflow above does not require the plugin. A public installer is not yet available.
+[Download the Windows x64 plugin ZIP](https://github.com/zhuimeng00/RbRM/releases/download/cloudcompare-v0.4.0/RbRM-CloudCompare-0.4.0-win64-CC2.13.2.zip) · [Release notes and checksums](https://github.com/zhuimeng00/RbRM/releases/tag/cloudcompare-v0.4.0)
+
+The **0.4.0 preview** uses the same `rbrm` environment as the paper CLI. Install the official CloudCompare 2.13.2 x64 build separately. Extract the entire plugin ZIP, open a Conda-enabled PowerShell in the extracted folder and adjust the executable path below.
+
+```powershell
+conda activate rbrm
+$cc = 'C:\Program Files\CloudCompare\CloudCompare.exe'
+.\Start-RbRM.ps1 -CloudCompareExe $cc -CheckOnly
+.\Start-RbRM.ps1 -CloudCompareExe $cc
+```
+
+Select pre-segmented feature clouds and open the blue **R** action. The plugin ZIP includes its own source, sample inputs and a backend test. For paper metrics, use the benchmark commands above.
 
 ## 📊 Qualitative Results
 
