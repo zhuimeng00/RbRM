@@ -99,7 +99,11 @@ If you find this work or codebase helpful in your research, please consider citi
 
 ---
 
-For academic inquiries, please feel free to contact the corresponding authors (`chenshuai@sia.cn`, `yangxu@sia.cn`).
+For academic inquiries or commercial licensing requests, please feel free to contact the corresponding authors (`chenshuai@sia.cn`, `yangxu@sia.cn`).
+
+## 📄 License
+
+This project is released under the **MIT Non-Commercial License (MIT-NC)** — see [LICENSE](LICENSE) for details. Use is permitted for academic research, education, and personal non-commercial evaluation only; commercial use requires separate written authorization. Third-party datasets and dependencies retain their original upstream licenses, and the separate CloudCompare C++ plugin wrapper linking against CloudCompare (GPLv2+) remains GPL-compatible.
 
 ### Acknowledgements
 
